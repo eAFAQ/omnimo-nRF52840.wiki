@@ -1,7 +1,4 @@
 Welcome to the **Omnimo-nRF52840** wiki! a compact development board that features the Nordic's powerful [nRF52840](https://www.nordicsemi.com/Products/nRF52840) multiprotocol SoC. This chip supports a wide array of wireless protocols, including Bluetooth Low Energy, Bluetooth mesh, NFC, Thread, Matter, and Zigbee.
-<p align="center">
-<img width="600" src="/Images/Omnimo-nRF52840.jpg">
-</p>
 
 ## Features & Specifications
 - Based on Nordic Semiconductor's nRF52840 (MDBT50Q-1MV2)
@@ -11,10 +8,6 @@ Welcome to the **Omnimo-nRF52840** wiki! a compact development board that featur
   - 12-bit, 200 KSPS ADC - 8 channels
   - 4 PWM channels
   - On-chip NFC-A tag for simplified pairing and payment solutions
-
-<p align="center">
-<img src="/Images/Omnimo-nRF52840-features.jpg">
-</p>
 
 ### Interfaces
 - 26 GPIO pins, Feather-compatible layout
