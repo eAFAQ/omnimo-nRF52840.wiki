@@ -9,6 +9,10 @@ Welcome to the **Omnimo-nRF52840** wiki! a compact development board that featur
   - 4 PWM channels
   - On-chip NFC-A tag for simplified pairing and payment solutions
 
+<p align="center">
+<img src="/Images/Omnimo-nRF52840-features.jpg">
+</p>
+
 ### Interfaces
 - 26 GPIO pins, Feather-compatible layout
 - mikroBUS
