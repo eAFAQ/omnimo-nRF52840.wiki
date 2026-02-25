@@ -10,7 +10,7 @@ Welcome to the **Omnimo-nRF52840** wiki! a compact development board that featur
   - On-chip NFC-A tag for simplified pairing and payment solutions
 
 <p align="center">
-<img src="/Images/Omnimo-nRF52840-features.jpg">
+<img src="https://github.com/eAFAQ/omnimo-nRF52840/blob/main/Images/Omnimo-nRF52840-features.jpg">
 </p>
 
 ### Interfaces
